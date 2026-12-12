@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G13 1.1-5 · Gegenwart und Urteilsbildung</title>
+<style>
+:root{--petrol:#2F6F7E;--petrol-dark:#245762;--kupfer:#B5835A;--bg:#F3EFE8;--text:#2b2b2b;--ok:#2e7d4f;--bad:#b3402f;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+header{background:var(--petrol);color:#eef6f8;padding:22px 0 34px;position:relative}
+header::after{content:"";position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);border:14px solid transparent;border-top-color:var(--petrol);border-bottom:0}
+.kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.85}
+h1{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.7rem,6vw,2.6rem);margin:.25em 0}
+header a{color:#fff}
+.prog{position:sticky;top:0;z-index:5;background:#ebe5da;border-bottom:1px solid #ddd5c5;padding:8px 0;margin-top:14px}
+.bar{height:8px;background:#d8d0c0;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--kupfer);transition:width .3s}
+.prog small{display:block;margin-top:4px;color:#555}
+section{margin-top:34px}
+h2{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--petrol);font-size:1.6rem;margin:0}
+.time{font-size:.8rem;color:var(--kupfer);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.rule{border:0;border-top:3px solid var(--petrol);margin:6px 0 16px}
+.box{background:#fff;border-top:5px solid var(--kupfer);padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.box h3{font-family:var(--serif);color:var(--petrol-dark);margin:0 0 8px;font-size:1.15rem}
+ul{padding-left:1.2em;margin:.3em 0}
+.tl{border-left:3px solid var(--petrol);margin:8px 0 0 6px;padding-left:16px}
+.tl div{margin-bottom:10px;position:relative}
+.tl div::before{content:"";position:absolute;left:-23px;top:6px;width:10px;height:10px;background:var(--kupfer);border-radius:50%}
+.tl b{color:var(--petrol-dark)}
+.q{margin-bottom:18px}
+.q p{font-weight:600;margin:0 0 8px}
+.opt{display:block;width:100%;min-height:44px;text-align:left;padding:10px 14px;margin-bottom:8px;font:1rem var(--sans);background:#fff;border:1px solid #bdb5a5;cursor:pointer}
+.opt.right{background:#e3f2e9;border-color:var(--ok)}
+.opt.wrong{background:#f8e4e0;border-color:var(--bad)}
+.fb{display:none;padding:10px 12px;background:#faf6ee;border-left:4px solid var(--petrol);font-size:.95rem}
+.btn{min-height:44px;padding:0 18px;font:600 1rem var(--sans);background:var(--petrol);color:#fff;border:1px solid var(--petrol);cursor:pointer}
+.btn.sec{background:#fff;color:var(--petrol)}
+select{min-height:44px;font:1rem var(--sans);padding:0 8px;border:1px solid #bdb5a5;background:#fff;max-width:100%;margin:2px}
+select.right{background:#e3f2e9;border-color:var(--ok)}select.wrong{background:#f8e4e0;border-color:var(--bad)}
+.cloze{line-height:2.6}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match .opt{margin:0;font-size:.95rem}
+.opt.sel{outline:3px solid var(--kupfer)}
+.opt.done{background:#e3f2e9;border-color:var(--ok);opacity:.75}
+.card{min-height:110px;width:100%;padding:16px;font:1rem var(--sans);border:1px solid #bdb5a5;background:#fff;border-top:5px solid var(--kupfer);cursor:pointer;text-align:center}
+.card.back{background:var(--petrol);color:#fff}
+.card small{display:block;opacity:.7;margin-top:6px}
+.check label{display:flex;gap:10px;align-items:center;min-height:44px}
+.check input{width:24px;height:24px;flex:none}
+.score{font-size:1.2rem;font-family:var(--serif)}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:30px 0}
+.nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--petrol);color:var(--petrol);text-decoration:none;font-weight:600;background:#fff}
+textarea{width:100%;min-height:110px;font:1rem var(--sans);padding:10px;border:1px solid #bdb5a5}
+footer{background:#e6dfd2;padding:18px 0;font-size:.85rem;margin-top:30px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="kicker">Gymnasium Bayern · LehrplanPLUS · G13 1.1-5</div>
+ <h1>Gegenwart und Urteilsbildung</h1>
+ <div>ca. 30 Minuten · Wiederholung, ersetzt den Unterricht nicht · <a href="index.html">← Übersicht</a></div>
+</div></header>
+<div class="prog"><div class="wrap"><div class="bar"><i id="pb"></i></div><small id="pt">Fortschritt: 0 von 6 Übungen bearbeitet</small></div></div>
+
+<main class="wrap">
+
+<section>
+ <div class="time">Phase 1 · ca. 3 Min.</div><h2>Lernziele und Selbsttest</h2><hr class="rule">
+ <div class="box"><h3>Das kannst du nach diesem Modul</h3>
+ <ul>
+  <li>die Entwicklung seit 2000 in Grundzügen darstellen,</li>
+  <li>zentrale ungelöste Streitfragen benennen,</li>
+  <li>Perspektiven unterscheiden und ein begründetes, sachliches Urteil formulieren.</li>
+ </ul></div>
+ <p><b>Selbsttest:</b> Was weißt du noch?</p>
+ <div class="quiz" id="selftest" data-name="Selbsttest"></div>
+</section>
+
+<section>
+ <div class="time">Phase 2 · ca. 10 Min.</div><h2>Kompakte Zusammenfassung</h2><hr class="rule">
+ <div class="box"><h3>Seit 2000</h3>
+  <ul>
+   <li><b>Zweite Intifada (ab 2000):</b> Gewaltsamer Aufstand mit vielen Selbstmordanschlägen und israelischen Militäreinsätzen. Beide Seiten hatten viele Opfer.</li>
+   <li><b>Sperranlage:</b> Israel errichtete ab 2002 Sperranlagen zum Westjordanland. Israel nennt Sicherheitsgründe, Kritiker verweisen auf Eingriffe in palästinensisches Leben und Land.</li>
+   <li><b>2005:</b> Israel zog Soldaten und Siedler aus dem Gazastreifen ab. <b>2007</b> übernahm die Hamas dort die Macht, danach folgten eine Blockade und mehrere Kriege.</li>
+   <li>Die Palästinenser sind politisch gespalten: Die Fatah dominiert im Westjordanland, die Hamas in Gaza.</li>
+   <li>Die israelischen Siedlungen im Westjordanland wuchsen weiter. Das gilt international überwiegend als Hindernis für eine Zweistaatenlösung.</li>
+  </ul></div>
+ <div class="box"><h3>Der 7. Oktober 2023 und die Folgen</h3>
+  <ul>
+   <li>Am 7. Oktober 2023 griff die Hamas Israel an. Rund 1 200 Menschen wurden getötet, etwa 250 verschleppt. Es war der größte Angriff auf Juden seit dem Holocaust.</li>
+   <li>Israel antwortete mit einem Krieg im Gazastreifen. Dabei starben sehr viele Zivilisten, es gab eine schwere humanitäre Krise.</li>
+   <li>Der Krieg wirkte auf die ganze Region (Libanon, Iran, Jemen) und löste weltweit Debatten aus.</li>
+   <li>Für aktuelle Entwicklungen gilt: Die Lage ändert sich, nutze seriöse, aktuelle Quellen. Zahlen sind teils umstritten.</li>
+  </ul></div>
+ <div class="box"><h3>Ungelöste Kernfragen</h3>
+  <ul>
+   <li><b>Grenzen und Staatlichkeit:</b> Zweistaatenlösung oder andere Modelle?</li>
+   <li><b>Jerusalem:</b> Hauptstadt für beide Seiten?</li>
+   <li><b>Flüchtlinge:</b> Rückkehrrecht und Entschädigung.</li>
+   <li><b>Siedlungen</b> im Westjordanland.</li>
+   <li><b>Sicherheit:</b> Terror, Existenzrecht Israels, Schutz der Zivilbevölkerung.</li>
+  </ul></div>
+ <div class="box"><h3>Perspektiven und Urteilsbildung</h3>
+  <ul>
+   <li>Die israelische und die palästinensische Gesellschaft sind jeweils <b>vielfältig</b>. Es gibt nicht „die“ eine Meinung.</li>
+   <li>Zu unterscheiden sind <b>Tatsachen</b>, <b>Deutungen</b> und <b>Wertungen</b>.</li>
+   <li>Ein gutes Urteil nennt Kriterien (z. B. Völkerrecht, Menschenrechte, Sicherheit, Selbstbestimmung), wägt Argumente ab und bleibt sachlich.</li>
+   <li><b>Antisemitismus</b> und <b>Islamfeindlichkeit</b> sind abzulehnen. Kritik an Regierungspolitik ist etwas anderes als Hass auf Menschen wegen ihrer Religion oder Herkunft.</li>
+   <li>Quellen prüfen: Wer spricht, mit welchem Interesse, wann? Bei Bildern und Social-Media-Beiträgen besonders vorsichtig sein.</li>
+  </ul></div>
+ <div class="box"><h3>Zeitleiste</h3>
+  <div class="tl">
+   <div><b>2000</b> Beginn der Zweiten Intifada</div>
+   <div><b>2002</b> Beginn des Baus der Sperranlagen</div>
+   <div><b>2005</b> Abzug aus dem Gazastreifen</div>
+   <div><b>2007</b> Hamas übernimmt die Macht in Gaza</div>
+   <div><b>7.10.2023</b> Angriff der Hamas, Beginn des Gaza-Krieges</div>
+  </div></div>
+</section>
+
+<section>
+ <div class="time">Phase 3 · ca. 12 Min.</div><h2>Übungen</h2><hr class="rule">
+ <h3>Übung 1 · Quiz</h3>
+ <div class="quiz" id="quiz1" data-name="Quiz"></div>
+ <h3>Übung 2 · Lückentext</h3>
+ <div class="box"><div class="cloze" id="cloze"></div><button class="btn" id="clozeBtn">Prüfen</button> <span id="clozeRes"></span></div>
+ <h3>Übung 3 · Zuordnen (antippen)</h3>
+ <p>Tippe zuerst links einen Begriff an, dann rechts die passende Erklärung.</p>
+ <div class="match" id="match"></div><p id="matchRes"></p>
+ <h3>Übung 4 · Richtig oder falsch?</h3>
+ <div class="quiz" id="tf" data-name="Richtig/Falsch"></div>
+ <h3>Übung 5 · Lernkarten</h3>
+ <p>Tippe auf die Karte, um sie umzudrehen.</p>
+ <button class="card" id="flash"></button>
+ <p><button class="btn sec" id="nextCard">Nächste Karte</button> <span id="cardNo"></span></p>
+</section>
+
+<section>
+ <div class="time">Phase 4 · ca. 5 Min.</div><h2>Selbstcheck</h2><hr class="rule">
+ <div class="box"><h3>Auswertung</h3><p class="score" id="score">Noch keine Fragen beantwortet.</p><p id="scoreTip"></p></div>
+ <div class="box check"><h3>Das kann ich</h3>
+  <label><input type="checkbox"> Ich kann die Entwicklung seit 2000 skizzieren.</label>
+  <label><input type="checkbox"> Ich kann die ungelösten Kernfragen nennen.</label>
+  <label><input type="checkbox"> Ich kann Tatsache, Deutung und Wertung unterscheiden.</label>
+  <label><input type="checkbox"> Ich kann ein Urteil mit Kriterien begründen.</label>
+  <p id="checkRes" class="score"></p></div>
+ <div class="box"><h3>Übung zur Urteilsbildung</h3>
+  <p>Welche Bedingungen müssten aus deiner Sicht erfüllt sein, damit ein dauerhafter Frieden möglich wird? Nenne zwei Bedingungen und begründe sie mit Kriterien. Die Eingabe wird nicht gespeichert.</p>
+  <textarea aria-label="Dein Urteil"></textarea></div>
+</section>
+
+<div class="nav"><a href="g13-1-1-modul4.html">← Modul 4</a><a href="index.html">Zur Übersicht</a></div>
+</main>
+
+<footer><div class="wrap">Philipp Specht, Christian-von-Bomhard Schule · [Straße, PLZ Ort] · [E-Mail] · Keine Cookies, kein Tracking, es werden keine Eingaben gespeichert. Diese Seite ist eine Wiederholung und ersetzt den Unterricht nicht.</div></footer>
+
+<script>
+(function(){
+var stats={}, done={}, TOTAL=6;
+function mark(k){done[k]=1;var n=Object.keys(done).length;document.getElementById("pb").style.width=(n/TOTAL*100)+"%";document.getElementById("pt").textContent="Fortschritt: "+n+" von "+TOTAL+" Übungen bearbeitet"}
+function score(){var r=0,t=0;for(var k in stats){r+=stats[k].r;t+=stats[k].t}
+ if(!t)return;document.getElementById("score").textContent=r+" von "+t+" Fragen richtig beantwortet";
+ var p=r/t;document.getElementById("scoreTip").textContent=p>=.8?"Sehr gut. Du kannst das Modul abhaken.":p>=.5?"Solide. Lies die Zusammenfassung zu den falschen Antworten noch einmal.":"Lies die Zusammenfassung noch einmal in Ruhe und versuche die Übungen erneut (Seite neu laden)."}
+function quiz(id,data){
+ var el=document.getElementById(id),name=el.dataset.name;stats[name]={r:0,t:0};var answered=0;
+ data.forEach(function(d){
+  var w=document.createElement("div");w.className="q";
+  w.innerHTML="<p>"+d.q+"</p>";
+  var fb=document.createElement("div");fb.className="fb";
+  var btns=d.o.map(function(t,i){
+   var b=document.createElement("button");b.className="opt";b.textContent=t;
+   b.onclick=function(){
+    if(w.dataset.d)return;w.dataset.d=1;
+    btns.forEach(function(x,j){if(j===d.a)x.classList.add("right")});
+    var ok=i===d.a;if(!ok)b.classList.add("wrong");
+    fb.textContent=(ok?"Richtig. ":"Nicht ganz. ")+d.e;fb.style.display="block";
+    stats[name].t++;if(ok)stats[name].r++;answered++;score();
+    if(answered===data.length)mark(name);
+   };w.appendChild(b);return b});
+  w.appendChild(fb);el.appendChild(w);
+ });
+}
+quiz("selftest",[
+ {q:"Welches Abkommen von 1993 sah eine palästinensische Selbstverwaltung vor?",o:["Oslo-Abkommen","Camp David 1978","Sykes-Picot"],a:0,e:"Die Kernfragen blieben aber offen."},
+ {q:"Wer wurde 1995 ermordet?",o:["Rabin","Arafat","Nasser"],a:0,e:"Ministerpräsident Rabin wurde von einem israelischen Extremisten erschossen."},
+ {q:"Was war die Erste Intifada?",o:["Palästinensischer Aufstand ab 1987","Krieg von 1967","Friedenskonferenz"],a:0,e:"Sie richtete sich gegen die Besatzung."}
+]);
+quiz("quiz1",[
+ {q:"Wer übernahm 2007 die Macht im Gazastreifen?",o:["Die Hamas","Die Fatah","Die UNO"],a:0,e:"Seitdem sind die Palästinenser politisch gespalten."},
+ {q:"Was geschah am 7. Oktober 2023?",o:["Die Hamas griff Israel an und verschleppte Geiseln","Israel besetzte den Sinai","Der Oslo-Prozess begann"],a:0,e:"Darauf folgte der Krieg im Gazastreifen."},
+ {q:"Welche Frage gehört zu den ungelösten Kernfragen?",o:["Der Status Jerusalems","Die Frage nach dem Suezkanal","Die Mandatsvergabe 1920"],a:0,e:"Außerdem: Grenzen, Flüchtlinge, Siedlungen, Sicherheit."},
+ {q:"Welche Aussage ist eine Wertung?",o:["Die Siedlungspolitik ist ungerecht.","Die Hamas übernahm 2007 die Macht in Gaza.","Der Sechstagekrieg fand 1967 statt."],a:0,e:"Tatsachen lassen sich überprüfen, Wertungen beruhen auf Maßstäben."}
+]);
+quiz("tf",[
+ {q:"In Israel und bei den Palästinensern gibt es jeweils nur eine Meinung zum Konflikt.",o:["Richtig","Falsch"],a:1,e:"Beide Gesellschaften sind vielfältig."},
+ {q:"Kritik an der Regierungspolitik eines Staates ist automatisch Antisemitismus.",o:["Richtig","Falsch"],a:1,e:"Sachliche Kritik an Politik ist etwas anderes als Hass auf Menschen. Antisemitismus ist trotzdem klar abzulehnen."},
+ {q:"Bei Social-Media-Bildern zum Konflikt sollte man die Quelle prüfen.",o:["Richtig","Falsch"],a:0,e:"Quellenkritik ist zentral."}
+]);
+var gaps=[["Die Zweite Intifada begann im Jahr",["2000","1987","2007"],0],["Im Gazastreifen übernahm 2007 die",["Hamas","PLO-Führung","UNO"],0],["Unterscheide Tatsachen, Deutungen und",["Wertungen","Gerüchte","Zensuren"],0],["Der Konflikt hat viele ungelöste",["Kernfragen","Mandate","Kanäle"],0],["Ein Urteil sollte mit Kriterien",["begründet werden","geraten werden","vermieden werden"],0]];
+var cl=document.getElementById("cloze");
+gaps.forEach(function(g,i){var d=document.createElement("div");d.innerHTML=g[0]+" ";var s=document.createElement("select");s.id="g"+i;s.innerHTML='<option value="">– wählen –</option>'+g[1].map(function(o,j){return'<option value="'+j+'">'+o+'</option>'}).join("");d.appendChild(s);cl.appendChild(d)});
+document.getElementById("clozeBtn").onclick=function(){var r=0;gaps.forEach(function(g,i){var s=document.getElementById("g"+i);s.className="";if(s.value==="")return;if(+s.value===g[2]){s.className="right";r++}else s.className="wrong"});
+ document.getElementById("clozeRes").textContent=r+" von "+gaps.length+" richtig"+(r<gaps.length?". Korrigiere die roten Felder und prüfe erneut.":". Sehr gut.");
+ stats["Lückentext"]={r:r,t:gaps.length};score();if(r===gaps.length)mark("Lückentext");};
+var pairs=[["Tatsache","Lässt sich überprüfen"],["Wertung","Beruht auf Maßstäben und Überzeugungen"],["Fatah","Dominiert im Westjordanland"],["Hamas","Herrscht seit 2007 in Gaza"],["Quellenkritik","Fragen nach Autor, Interesse und Zeitpunkt"]];
+var m=document.getElementById("match"),L=document.createElement("div"),R=document.createElement("div"),sel=null,cnt=0,tries=0;
+function shuf(a){return a.map(function(x){return[Math.random(),x]}).sort(function(a,b){return a[0]-b[0]}).map(function(x){return x[1]})}
+pairs.forEach(function(p){var b=document.createElement("button");b.className="opt";b.textContent=p[0];b.dataset.k=p[0];b.onclick=function(){if(b.classList.contains("done"))return;if(sel)sel.classList.remove("sel");sel=b;b.classList.add("sel")};L.appendChild(b)});
+shuf(pairs).forEach(function(p){var b=document.createElement("button");b.className="opt";b.textContent=p[1];b.dataset.k=p[0];b.onclick=function(){if(!sel||b.classList.contains("done"))return;tries++;
+ if(sel.dataset.k===b.dataset.k){sel.classList.remove("sel");sel.classList.add("done");b.classList.add("done");sel=null;cnt++;document.getElementById("matchRes").textContent=cnt+" von "+pairs.length+" zugeordnet";if(cnt===pairs.length){stats["Zuordnen"]={r:pairs.length,t:tries};document.getElementById("matchRes").textContent="Alle zugeordnet mit "+tries+" Versuchen. Sehr gut.";score();mark("Zuordnen")}}
+ else{b.classList.add("wrong");setTimeout(function(){b.classList.remove("wrong")},700)}};R.appendChild(b)});
+m.appendChild(L);m.appendChild(R);
+var cards=[["Nenne die ungelösten Kernfragen.","Grenzen/Staatlichkeit, Jerusalem, Flüchtlinge, Siedlungen, Sicherheit."],["Was geschah 2005 und 2007 in Gaza?","2005 Abzug Israels, 2007 Machtübernahme der Hamas."],["Was geschah am 7.10.2023?","Angriff der Hamas auf Israel mit rund 1 200 Toten und etwa 250 Verschleppten, danach Krieg in Gaza."],["Wie unterscheidet man Tatsache und Wertung?","Tatsachen sind überprüfbar, Wertungen beruhen auf Maßstäben."],["Was gehört zu einem guten Urteil?","Kriterien, Abwägen von Argumenten, Sachlichkeit, Quellenkritik."]];
+var ci=0,back=false,fc=document.getElementById("flash"),seen={};
+function show(){fc.className="card"+(back?" back":"");fc.innerHTML=(back?cards[ci][1]:cards[ci][0])+"<small>"+(back?"Antwort":"Tippen zum Umdrehen")+"</small>";document.getElementById("cardNo").textContent=(ci+1)+" / "+cards.length}
+fc.onclick=function(){back=!back;if(back){seen[ci]=1;if(Object.keys(seen).length===cards.length)mark("Lernkarten")}show()};
+document.getElementById("nextCard").onclick=function(){ci=(ci+1)%cards.length;back=false;show()};show();
+var cbs=document.querySelectorAll(".check input");
+[].forEach.call(cbs,function(c){c.onchange=function(){var n=[].filter.call(cbs,function(x){return x.checked}).length;document.getElementById("checkRes").textContent=n+" von "+cbs.length+" Punkten sicher."+(n===cbs.length?" Modul geschafft!":"");}});
+})();
+</script>
+</body>
+</html>

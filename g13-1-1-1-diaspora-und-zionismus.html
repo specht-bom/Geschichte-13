@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G13 1.1-1 · Diaspora und Zionismus</title>
+<style>
+:root{--petrol:#2F6F7E;--petrol-dark:#245762;--kupfer:#B5835A;--bg:#F3EFE8;--text:#2b2b2b;--ok:#2e7d4f;--bad:#b3402f;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+header{background:var(--petrol);color:#eef6f8;padding:22px 0 34px;position:relative}
+header::after{content:"";position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);border:14px solid transparent;border-top-color:var(--petrol);border-bottom:0}
+.kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.85}
+h1{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.7rem,6vw,2.6rem);margin:.25em 0}
+header a{color:#fff}
+.prog{position:sticky;top:0;z-index:5;background:#ebe5da;border-bottom:1px solid #ddd5c5;padding:8px 0;margin-top:14px}
+.bar{height:8px;background:#d8d0c0;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--kupfer);transition:width .3s}
+.prog small{display:block;margin-top:4px;color:#555}
+section{margin-top:34px}
+h2{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--petrol);font-size:1.6rem;margin:0}
+.time{font-size:.8rem;color:var(--kupfer);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.rule{border:0;border-top:3px solid var(--petrol);margin:6px 0 16px}
+.box{background:#fff;border-top:5px solid var(--kupfer);padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.box h3{font-family:var(--serif);color:var(--petrol-dark);margin:0 0 8px;font-size:1.15rem}
+ul{padding-left:1.2em;margin:.3em 0}
+.tl{border-left:3px solid var(--petrol);margin:8px 0 0 6px;padding-left:16px}
+.tl div{margin-bottom:10px;position:relative}
+.tl div::before{content:"";position:absolute;left:-23px;top:6px;width:10px;height:10px;background:var(--kupfer);border-radius:50%}
+.tl b{color:var(--petrol-dark)}
+.q{margin-bottom:18px}
+.q p{font-weight:600;margin:0 0 8px}
+.opt{display:block;width:100%;min-height:44px;text-align:left;padding:10px 14px;margin-bottom:8px;font:1rem var(--sans);background:#fff;border:1px solid #bdb5a5;cursor:pointer}
+.opt.right{background:#e3f2e9;border-color:var(--ok)}
+.opt.wrong{background:#f8e4e0;border-color:var(--bad)}
+.fb{display:none;padding:10px 12px;background:#faf6ee;border-left:4px solid var(--petrol);font-size:.95rem}
+.btn{min-height:44px;padding:0 18px;font:600 1rem var(--sans);background:var(--petrol);color:#fff;border:1px solid var(--petrol);cursor:pointer}
+.btn.sec{background:#fff;color:var(--petrol)}
+select{min-height:44px;font:1rem var(--sans);padding:0 8px;border:1px solid #bdb5a5;background:#fff;max-width:100%;margin:2px}
+select.right{background:#e3f2e9;border-color:var(--ok)}select.wrong{background:#f8e4e0;border-color:var(--bad)}
+.cloze{line-height:2.6}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match .opt{margin:0;font-size:.95rem}
+.opt.sel{outline:3px solid var(--kupfer)}
+.opt.done{background:#e3f2e9;border-color:var(--ok);opacity:.75}
+.flip{perspective:800px;margin-bottom:12px}
+.card{min-height:110px;width:100%;padding:16px;font:1rem var(--sans);border:1px solid #bdb5a5;background:#fff;border-top:5px solid var(--kupfer);cursor:pointer;text-align:center}
+.card.back{background:var(--petrol);color:#fff;border-top-color:var(--kupfer)}
+.card small{display:block;opacity:.7;margin-top:6px}
+.check label{display:flex;gap:10px;align-items:center;min-height:44px}
+.check input{width:24px;height:24px}
+.score{font-size:1.2rem;font-family:var(--serif)}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:30px 0}
+.nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--petrol);color:var(--petrol);text-decoration:none;font-weight:600;background:#fff}
+footer{background:#e6dfd2;padding:18px 0;font-size:.85rem;margin-top:30px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="kicker">Gymnasium Bayern · LehrplanPLUS · G13 1.1-1</div>
+ <h1>Diaspora und Zionismus</h1>
+ <div>ca. 30 Minuten · Wiederholung, ersetzt den Unterricht nicht · <a href="index.html">← Übersicht</a></div>
+</div></header>
+<div class="prog"><div class="wrap"><div class="bar"><i id="pb"></i></div><small id="pt">Fortschritt: 0 von 6 Übungen bearbeitet</small></div></div>
+
+<main class="wrap">
+
+<section>
+ <div class="time">Phase 1 · ca. 3 Min.</div><h2>Lernziele und Selbsttest</h2><hr class="rule">
+ <div class="box"><h3>Das kannst du nach diesem Modul</h3>
+ <ul>
+  <li>erklären, was <b>Diaspora</b> bedeutet und warum sie für die jüdische Geschichte wichtig ist,</li>
+  <li>den <b>Zionismus</b> als jüdische Nationalbewegung einordnen und seine Ursachen nennen,</li>
+  <li>zentrale Personen, Daten und Begriffe (Herzl, 1897, Alija) sicher anwenden.</li>
+ </ul></div>
+ <p><b>Selbsttest:</b> Was weißt du noch? Antworte spontan, du bekommst sofort eine Rückmeldung.</p>
+ <div class="quiz" id="selftest" data-name="Selbsttest"></div>
+</section>
+
+<section>
+ <div class="time">Phase 2 · ca. 10 Min.</div><h2>Kompakte Zusammenfassung</h2><hr class="rule">
+ <div class="box"><h3>Diaspora: das Leben in der Zerstreuung</h3>
+  <p>„Diaspora“ stammt aus dem Griechischen und bedeutet Zerstreuung. Gemeint ist das Leben jüdischer Gemeinden außerhalb des Landes Israel.</p>
+  <ul>
+   <li>Schon nach der Eroberung Jerusalems durch die Babylonier (586 v. Chr.) lebten viele Juden im Exil.</li>
+   <li>Nach der Zerstörung des Zweiten Tempels durch die Römer (70 n. Chr.) und den Aufständen gegen Rom lebten immer mehr Juden in vielen Ländern Europas, Nordafrikas und Asiens.</li>
+   <li>Trotz der Zerstreuung blieb die gemeinsame Identität erhalten: durch Religion, Gebet, Schrift und die Hoffnung auf Rückkehr nach Zion (Jerusalem).</li>
+   <li>In Europa waren Juden oft Diskriminierung und Verfolgung ausgesetzt (<b>Antisemitismus</b>).</li>
+  </ul></div>
+ <div class="box"><h3>Ursachen des Zionismus im 19. Jahrhundert</h3>
+  <ul>
+   <li><b>Nationalismus:</b> Überall in Europa forderten Völker eigene Nationalstaaten. Dieses Denken beeinflusste auch jüdische Denker.</li>
+   <li><b>Gleichberechtigung ohne Sicherheit:</b> Im 19. Jh. erhielten Juden in vielen Staaten rechtliche Gleichstellung. Trotzdem blieb Antisemitismus bestehen und nahm teils neue Formen an.</li>
+   <li><b>Pogrome im Russischen Reich</b> ab 1881 lösten Fluchtbewegungen aus.</li>
+   <li><b>Dreyfus-Affäre</b> in Frankreich (ab 1894): Ein jüdischer Offizier wurde zu Unrecht verurteilt. Der Journalist Theodor Herzl erlebte den Prozess mit.</li>
+  </ul></div>
+ <div class="box"><h3>Zionismus: Ziele und Strömungen</h3>
+  <p>„Zion“ ist ein Name für Jerusalem. Der <b>Zionismus</b> ist eine jüdische Nationalbewegung. Sie will eine gesicherte „Heimstätte“ für das jüdische Volk in Palästina schaffen.</p>
+  <ul>
+   <li><b>Politischer Zionismus</b> (Theodor Herzl): Ein Staat soll durch Diplomatie und internationale Anerkennung entstehen.</li>
+   <li><b>Praktischer Zionismus:</b> Einwanderung und Aufbau von Siedlungen, Landwirtschaft und Schulen.</li>
+   <li><b>Kultureller und sozialistischer Zionismus:</b> Wiederbelebung von Sprache und Kultur (Hebräisch), Gemeinschaftssiedlungen (Kibbuz).</li>
+   <li>Nicht alle Juden unterstützten den Zionismus. Manche lehnten ihn aus religiösen Gründen ab, andere wollten sich in ihren Heimatländern integrieren.</li>
+  </ul></div>
+ <div class="box"><h3>Zeitleiste</h3>
+  <div class="tl">
+   <div><b>586 v. Chr.</b> Babylonisches Exil</div>
+   <div><b>70 n. Chr.</b> Zerstörung des Zweiten Tempels durch die Römer</div>
+   <div><b>ab 1881</b> Pogrome im Russischen Reich, Fluchtbewegung</div>
+   <div><b>1882</b> Beginn der ersten Einwanderungswelle (Alija) nach Palästina</div>
+   <div><b>1894</b> Beginn der Dreyfus-Affäre</div>
+   <div><b>1896</b> Herzl veröffentlicht „Der Judenstaat“</div>
+   <div><b>1897</b> Erster Zionistenkongress in Basel (Basler Programm)</div>
+  </div></div>
+</section>
+
+<section>
+ <div class="time">Phase 3 · ca. 12 Min.</div><h2>Übungen</h2><hr class="rule">
+
+ <h3>Übung 1 · Quiz</h3>
+ <div class="quiz" id="quiz1" data-name="Quiz"></div>
+
+ <h3>Übung 2 · Lückentext</h3>
+ <div class="box"><div class="cloze" id="cloze"></div><button class="btn" id="clozeBtn">Prüfen</button> <span id="clozeRes"></span></div>
+
+ <h3>Übung 3 · Zuordnen (antippen)</h3>
+ <p>Tippe zuerst links einen Begriff an, dann rechts die passende Erklärung.</p>
+ <div class="match" id="match"></div><p id="matchRes"></p>
+
+ <h3>Übung 4 · Richtig oder falsch?</h3>
+ <div class="quiz" id="tf" data-name="Richtig/Falsch"></div>
+
+ <h3>Übung 5 · Lernkarten</h3>
+ <p>Tippe auf die Karte, um sie umzudrehen. Mit „Nächste Karte“ geht es weiter.</p>
+ <button class="card" id="flash"></button>
+ <p><button class="btn sec" id="nextCard">Nächste Karte</button> <span id="cardNo"></span></p>
+</section>
+
+<section>
+ <div class="time">Phase 4 · ca. 5 Min.</div><h2>Selbstcheck</h2><hr class="rule">
+ <div class="box"><h3>Auswertung</h3><p class="score" id="score">Noch keine Fragen beantwortet.</p><p id="scoreTip"></p></div>
+ <div class="box check"><h3>Das kann ich</h3>
+  <label><input type="checkbox"> Ich kann Diaspora erklären.</label>
+  <label><input type="checkbox"> Ich kann mindestens drei Ursachen für die Entstehung des Zionismus nennen.</label>
+  <label><input type="checkbox"> Ich kann die Rolle von Theodor Herzl und dem Kongress von 1897 beschreiben.</label>
+  <label><input type="checkbox"> Ich kann verschiedene Strömungen des Zionismus unterscheiden.</label>
+  <label><input type="checkbox"> Ich kann erklären, warum nicht alle Juden den Zionismus unterstützten.</label>
+  <p id="checkRes" class="score"></p></div>
+ <div class="box"><h3>Denkfrage für dich</h3><p>Warum reichte die rechtliche Gleichstellung vieler Juden im 19. Jahrhundert aus Sicht der Zionisten nicht aus? Überlege dir zwei Argumente und prüfe sie an deinem Wissen über Antisemitismus und Nationalismus.</p></div>
+</section>
+
+<div class="nav"><a href="index.html">← Übersicht</a><a href="g13-1-1-modul2.html">Modul 2 →</a></div>
+</main>
+
+<footer><div class="wrap">Philipp Specht, Christian-von-Bomhard Schule · [Straße, PLZ Ort] · [E-Mail] · Keine Cookies, kein Tracking, es werden keine Eingaben gespeichert. Diese Seite ist eine Wiederholung und ersetzt den Unterricht nicht.</div></footer>
+
+<script>
+(function(){
+var stats={}, done={}, TOTAL=6;
+function mark(k){done[k]=1;var n=Object.keys(done).length;document.getElementById("pb").style.width=(n/TOTAL*100)+"%";document.getElementById("pt").textContent="Fortschritt: "+n+" von "+TOTAL+" Übungen bearbeitet"}
+function score(){var r=0,t=0;for(var k in stats){r+=stats[k].r;t+=stats[k].t}
+ if(!t)return;document.getElementById("score").textContent=r+" von "+t+" Fragen richtig beantwortet";
+ var p=r/t;document.getElementById("scoreTip").textContent=p>=.8?"Sehr gut. Du kannst das Modul abhaken.":p>=.5?"Solide. Lies die Zusammenfassung zu den falschen Antworten noch einmal.":"Lies die Zusammenfassung noch einmal in Ruhe und versuche die Übungen erneut (Seite neu laden)."}
+function quiz(id,data){
+ var el=document.getElementById(id),name=el.dataset.name;stats[name]={r:0,t:0};var answered=0;
+ data.forEach(function(d){
+  var w=document.createElement("div");w.className="q";
+  w.innerHTML="<p>"+d.q+"</p>";
+  var fb=document.createElement("div");fb.className="fb";
+  var btns=d.o.map(function(t,i){
+   var b=document.createElement("button");b.className="opt";b.textContent=t;
+   b.onclick=function(){
+    if(w.dataset.d)return;w.dataset.d=1;
+    btns.forEach(function(x,j){if(j===d.a)x.classList.add("right")});
+    var ok=i===d.a;if(!ok)b.classList.add("wrong");
+    fb.textContent=(ok?"Richtig. ":"Nicht ganz. ")+d.e;fb.style.display="block";
+    stats[name].t++;if(ok)stats[name].r++;answered++;score();
+    if(answered===data.length)mark(name);
+   };w.appendChild(b);return b});
+  w.appendChild(fb);el.appendChild(w);
+ });
+}
+quiz("selftest",[
+ {q:"Was bedeutet „Diaspora“?",o:["Rückkehr in die Heimat","Zerstreuung, Leben außerhalb des Landes Israel","Jüdischer Feiertag"],a:1,e:"Diaspora heißt Zerstreuung und meint jüdische Gemeinden außerhalb des Landes Israel."},
+ {q:"Wofür steht „Zion“?",o:["Für Jerusalem bzw. das Land Israel","Für eine Partei","Für ein Gesetz"],a:0,e:"Zion ist ein Name für Jerusalem und steht symbolisch für die Sehnsucht nach dem Land."},
+ {q:"Welches Wort passt zur Judenfeindschaft?",o:["Imperialismus","Antisemitismus","Föderalismus"],a:1,e:"Antisemitismus bezeichnet Judenfeindschaft."}
+]);
+quiz("quiz1",[
+ {q:"Wer gilt als Begründer des politischen Zionismus?",o:["Theodor Herzl","Otto von Bismarck","David Ben-Gurion"],a:0,e:"Theodor Herzl schrieb 1896 „Der Judenstaat“ und organisierte 1897 den ersten Zionistenkongress."},
+ {q:"Wo fand der Erste Zionistenkongress 1897 statt?",o:["Jerusalem","Basel","Paris"],a:1,e:"Der Kongress tagte in Basel in der Schweiz."},
+ {q:"Welches Ereignis erlebte Herzl als Journalist in Frankreich mit?",o:["Die Dreyfus-Affäre","Die Französische Revolution","Den Wiener Kongress"],a:0,e:"Die Dreyfus-Affäre zeigte, dass Antisemitismus auch trotz rechtlicher Gleichstellung wirkte."},
+ {q:"Was bezeichnet die „Alija“?",o:["Die Einwanderung von Juden nach Palästina","Ein jüdisches Gebet","Eine Verfassung"],a:0,e:"Alija heißt wörtlich „Aufstieg“ und meint die jüdische Einwanderung in das Land Israel."}
+]);
+quiz("tf",[
+ {q:"Alle Juden unterstützten im 19. Jahrhundert den Zionismus.",o:["Richtig","Falsch"],a:1,e:"Viele lehnten ihn ab, etwa aus religiösen Gründen oder weil sie sich in ihren Heimatländern integrieren wollten."},
+ {q:"Der Nationalismus in Europa beeinflusste die Entstehung des Zionismus.",o:["Richtig","Falsch"],a:0,e:"Die Idee, dass jedes Volk einen eigenen Staat haben solle, prägte auch zionistisches Denken."},
+ {q:"Der Begriff Diaspora bezieht sich nur auf die Zeit des Nationalsozialismus.",o:["Richtig","Falsch"],a:1,e:"Die Diaspora begann schon in der Antike, etwa mit dem Exil in Babylon."}
+]);
+// Lückentext
+var gaps=[["Die Zerstreuung jüdischer Gemeinden nennt man",["Diaspora","Alija","Kibbuz"],0],["Der Begründer des politischen Zionismus hieß Theodor",["Herzl","Heine","Rathenau"],0],["Der Erste Zionistenkongress fand im Jahr",["1848","1897","1917"],1],["Ein Gemeinschaftsdorf der zionistischen Siedler heißt",["Kibbuz","Mandat","Pogrom"],0],["Gewaltsame Ausschreitungen gegen Juden im Russischen Reich nennt man",["Pogrome","Alijot","Reformen"],0]];
+var cl=document.getElementById("cloze");
+gaps.forEach(function(g,i){var d=document.createElement("div");d.innerHTML=g[0]+" ";var s=document.createElement("select");s.id="g"+i;s.innerHTML='<option value="">– wählen –</option>'+g[1].map(function(o,j){return'<option value="'+j+'">'+o+'</option>'}).join("");d.appendChild(s);cl.appendChild(d)});
+document.getElementById("clozeBtn").onclick=function(){var r=0;gaps.forEach(function(g,i){var s=document.getElementById("g"+i);s.className="";if(s.value==="")return;if(+s.value===g[2]){s.className="right";r++}else s.className="wrong"});
+ document.getElementById("clozeRes").textContent=r+" von "+gaps.length+" richtig"+(r<gaps.length?". Korrigiere die roten Felder und prüfe erneut.":". Sehr gut.");
+ stats["Lückentext"]={r:r,t:gaps.length};score();if(r===gaps.length)mark("Lückentext");};
+// Zuordnen
+var pairs=[["Diaspora","Leben jüdischer Gemeinden außerhalb des Landes Israel"],["Zionismus","Jüdische Nationalbewegung mit dem Ziel einer Heimstätte in Palästina"],["Antisemitismus","Judenfeindschaft"],["Alija","Einwanderung von Juden nach Palästina"],["Kibbuz","Gemeinschaftssiedlung mit gemeinsamem Eigentum"]];
+var m=document.getElementById("match"),L=document.createElement("div"),R=document.createElement("div"),sel=null,cnt=0,tries=0;
+function shuf(a){return a.map(function(x){return[Math.random(),x]}).sort(function(a,b){return a[0]-b[0]}).map(function(x){return x[1]})}
+pairs.forEach(function(p){var b=document.createElement("button");b.className="opt";b.textContent=p[0];b.dataset.k=p[0];b.onclick=function(){if(b.classList.contains("done"))return;if(sel)sel.classList.remove("sel");sel=b;b.classList.add("sel")};L.appendChild(b)});
+shuf(pairs).forEach(function(p){var b=document.createElement("button");b.className="opt";b.textContent=p[1];b.dataset.k=p[0];b.onclick=function(){if(!sel||b.classList.contains("done"))return;tries++;
+ if(sel.dataset.k===b.dataset.k){sel.classList.remove("sel");sel.classList.add("done");b.classList.add("done");sel=null;cnt++;document.getElementById("matchRes").textContent=cnt+" von "+pairs.length+" zugeordnet";if(cnt===pairs.length){stats["Zuordnen"]={r:pairs.length,t:tries};document.getElementById("matchRes").textContent="Alle zugeordnet mit "+tries+" Versuchen. Sehr gut.";score();mark("Zuordnen")}}
+ else{b.classList.add("wrong");setTimeout(function(){b.classList.remove("wrong")},700)}};R.appendChild(b)});
+m.appendChild(L);m.appendChild(R);
+// Lernkarten
+var cards=[["Was ist Diaspora?","Zerstreuung: Leben jüdischer Gemeinden außerhalb des Landes Israel."],["Wer war Theodor Herzl?","Journalist, Begründer des politischen Zionismus, Autor von „Der Judenstaat“ (1896)."],["Was geschah 1897 in Basel?","Der Erste Zionistenkongress. Ziel: eine gesicherte Heimstätte in Palästina."],["Was war die Dreyfus-Affäre?","Ab 1894 wurde in Frankreich ein jüdischer Offizier zu Unrecht verurteilt. Sie zeigte, wie stark Antisemitismus war."],["Nenne zwei Ursachen des Zionismus.","Nationalismus in Europa, Antisemitismus und Pogrome."],["Was ist ein Kibbuz?","Eine ländliche Gemeinschaftssiedlung mit gemeinsamem Eigentum."]];
+var ci=0,back=false,fc=document.getElementById("flash"),seen={};
+function show(){fc.className="card"+(back?" back":"");fc.innerHTML=(back?cards[ci][1]:cards[ci][0])+"<small>"+(back?"Antwort":"Tippen zum Umdrehen")+"</small>";document.getElementById("cardNo").textContent=(ci+1)+" / "+cards.length}
+fc.onclick=function(){back=!back;if(back){seen[ci]=1;if(Object.keys(seen).length===cards.length)mark("Lernkarten")}show()};
+document.getElementById("nextCard").onclick=function(){ci=(ci+1)%cards.length;back=false;show()};show();
+// Checkliste
+var cbs=document.querySelectorAll(".check input");
+[].forEach.call(cbs,function(c){c.onchange=function(){var n=[].filter.call(cbs,function(x){return x.checked}).length;document.getElementById("checkRes").textContent=n+" von "+cbs.length+" Punkten sicher."+(n===cbs.length?" Modul geschafft!":"");}});
+})();
+</script>
+</body>
+</html>
